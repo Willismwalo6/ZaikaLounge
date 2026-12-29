@@ -1,0 +1,10 @@
+const MENU={
+'Rice and Biryani':'Veg Pulao 630|Matar Pulao 625|Jeera Rice 625|Prawn Pulao 1100|Mutton Biriyani 850|Chicken Biriryani 799',
+'Breads and Roti':'Mutton Keema Naan 300|Lachha Paratha 160|Garlic Naan/Turbo Naan 165|Plain Naan 150|Butter Naan 160|Butter Fulka Roti 105|Tandoori Roti 100|Fulka Roti 99',
+'Chinese and Asian':"Chicken Kungpao Style 950|Work Tossed Chinese Greens 785|Corn Mushroom In Chilli Soya Sauce 785|Shredded Pork With Bok Choy 1150|Jiang'S Chilli Chicken 899|Sizzling Chicken 975|Chicken Spring Roll 560|Veg Spring Roll 480|Chili Paneer Dry 810|Veg Lollipop 775|Veg Sizzler 775|Chips (Sichuan) 499|Crispy Chilli Mushroom 799|American Corn 775",
+'Indian Curries and Mains':'Paneer Bhurji 875|Railway Mutton Curry 1350|Highway Fish Curry 1025|Jalfrezi Paneer 875|Prawns Malai Curry 1350|Mutton Rogan Josh 950|Vegetable Patiala 875|Whole Fish In Mustard Gravy 1700|Paneer Butter Masala 850|Diwani Handi 799|Matar Paneer 850|Chana Masala 750|Raan Jhalpherji 1299|Keema Matar 950|Hyerabadi Chicken 1250|Chicken Butter Masala 925|Dhania Murgh 925|Chicken Handi 925|Chicken Malai Kebab 899|Tawa Mutton 1199',
+'Soups':'Chicken Soup 450|Cream Of Mushroom Soup 420|Burnt Garlic Noodle Clear Soup Veg 450|Sweet Corn Thick Soup Veg 400|Cream Of Tomato Soup 450|Hot And Sour Thick Soup Veg 400',
+'Grills, Meat and Seafood':'Mutton Mishikaki 1199|Mutton Choma 1100|Kienyeji Chicken 1100|Honey Glazed Boneless Bbq Pork 1099|Pork Chops 1050|Whole Fish In Butter Garlic Sauce 1700|Grilled Fish 1050|Methi Fish Tikka 950|Fish Fingers 1050|Pahari Chicken 899|Chicken Wings 899|Jumbo Non Veg Kebab Platter 2600|Saffron Paneer Tikka 850|Paneer And Corn Seekh Kebab 810|Mutton Seekh Kebab 899|Paneer Peshawari Tikka 815|Veg Seekhkebab 775|Harabhara Kebab 750|Vegetable Cutlet 775',
+'Pizza, Burgers and Fast Food':'Meat Lover (Pizza) 750|Chicken Pizza 720|Vegetable Pizza 699|Mushroom Pizza 699|Lamb Burger 650|Veg Burger 550|Chicken Burger 550|Veg Sandwich 450|Chips 365|Zaika Special Chicken Combo 799|Cheese Finger 820',
+'Accompaniments':'Ugali 180',
+'Drinks':'Jal Jeera Mojito 399|Sweet Lassi 350|Salted Lassi 350'};
